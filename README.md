@@ -48,7 +48,16 @@ Video-editor-viral/
 ## Cómo usarla
 
 ### 1. Instalar la skill en tu agente
-Copia esta carpeta en el directorio de skills de tu herramienta (por ejemplo, `~/.gemini/config/skills/video-editor-viral/` o `.agent/skills/video-editor-viral/` dentro de tu espacio de trabajo).
+
+#### Opción A — Instalación por prompt (recomendada)
+Copia y pega este prompt directamente en tu agente de programación (Antigravity, Gemini CLI, Claude Code, Cursor, etc.):
+
+```text
+Instala la skill "video-editor-viral" desde https://github.com/gleek9/Video-editor-viral en mi carpeta global de skills (o en .agent/skills/video-editor-viral/ si es solo para este proyecto), lee su SKILL.md para verificar la estructura y confírmame cuando quede lista para usarse.
+```
+
+#### Opción B — Instalación manual
+Clona o copia esta carpeta en el directorio de skills de tu herramienta (por ejemplo, `~/.gemini/config/skills/video-editor-viral/` o `.agent/skills/video-editor-viral/` dentro de tu espacio de trabajo).
 
 ### 2. Requisitos del proyecto destino
 Cuando la skill prepare un proyecto nuevo (copiando `assets/plantilla/`), necesitarás:

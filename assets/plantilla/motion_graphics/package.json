@@ -1,0 +1,18 @@
+{
+  "name": "edicion-motion-graphics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motion graphics con fondo transparente para Adobe Premiere Pro",
+  "dependencies": {
+    "@remotion/cli": "^4.0.507",
+    "@remotion/paths": "^4.0.507",
+    "lucide-react": "^1.76.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.507"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.31",
+    "typescript": "^5.9.3"
+  }
+}
